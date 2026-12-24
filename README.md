@@ -1,5 +1,7 @@
 # gocart23
 
+![GitHub License](https://img.shields.io/github/license/kreier/gocart23)
+
 Electric gocart student project with FRC components. Some inspiration is taken from TAS on Formosa:
 
 <img src="docs/20221202a.jpg" width="49%"> <img src="docs/20221202b.jpg" width="49%">
